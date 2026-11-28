@@ -24,3 +24,25 @@
 //     return false;
 //   }
 // }
+
+// import 'package:riverpod_annotation/riverpod_annotation.dart';
+// import 'user_repository.dart';
+// import 'user_model.dart';
+
+// part 'user_service.g.dart';
+
+// class UserService {
+//   final UserRepository _userRepository;
+
+//   UserService(this._userRepository);
+
+//   Future<bool> checkUserIsActive() async {
+//     UserData userData = await _userRepository.fetchUserData();
+
+//     return userData.isActive;
+//   }
+// }
+
+// @riverpod
+// UserService userService(UserServiceRef ref) =>
+//     UserService(ref.read(userRepositoryProvider));
